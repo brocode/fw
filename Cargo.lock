@@ -450,7 +450,7 @@ dependencies = [
 
 [[package]]
 name = "fw"
-version = "2.21.0"
+version = "2.22.0"
 dependencies = [
  "clap",
  "crossbeam",
