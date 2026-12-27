@@ -12,7 +12,7 @@ edition = "2024"
 include = ["src/**/*", "LICENSE", "README.md"]
 
 [dependencies]
-walkdir = "2"
+walkdir = "3"
 dirs = "7"
 toml = "1.1"
 serde_json = "1.0.150"
